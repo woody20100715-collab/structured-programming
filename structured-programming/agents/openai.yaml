@@ -1,0 +1,7 @@
+interface:
+  display_name: "结构化编程"
+  short_description: "按职责拆分代码，用顺序、选择和循环组织逻辑，验证关键路径和边界条件"
+  default_prompt: "请用 $structured-programming 完成这次编程任务，沿用项目约定并验证关键行为。"
+
+policy:
+  allow_implicit_invocation: true
